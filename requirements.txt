@@ -1,0 +1,10 @@
+argcomplete
+numpy
+tensorflow
+torch
+torchvision
+matplotlib
+opencv-python
+pillow
+scikit-learn
+pandas

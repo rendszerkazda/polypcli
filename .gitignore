@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cursor/
+
+# Large / sensitive data
+data/
+data_full/
+output/
+saved_models/
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+
